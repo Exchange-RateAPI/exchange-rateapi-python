@@ -2,7 +2,7 @@
 
 > **Exchange Rate API is now **AllRatesToday**.** This package keeps working against `exchange-rateapi.com`, but it is no longer updated. For new projects use the AllRatesToday SDKs and docs at [github.com/AllRates-Today](https://github.com/AllRates-Today) — the same real-time API plus official rates from 121 central banks. Docs: [allratestoday.com/docs](https://allratestoday.com/docs/).
 
-[![Powered by Exchange-RateAPI](https://img.shields.io/badge/Powered%20by-Exchange--RateAPI-blueviolet.svg)](https://exchange-rateapi.com)
+[![Powered by Exchange-RateAPI](https://img.shields.io/badge/Powered%20by-Exchange--RateAPI-blueviolet.svg)](https://allratestoday.com)
 
 [![PyPI version](https://img.shields.io/pypi/v/exchangerateapi.svg)](https://pypi.org/project/exchangerateapi/)
 [![license](https://img.shields.io/pypi/l/exchangerateapi.svg)](https://github.com/Exchange-RateAPI/exchange-rateapi-python/blob/main/LICENSE)
@@ -312,9 +312,9 @@ This SDK uses only Python standard library (`urllib`, `json`). No external packa
 
 ## Links
 
-- [API Documentation](https://exchange-rateapi.com/developers)
+- [API Documentation](https://allratestoday.com/docs/)
 - [Register (Free)](https://exchange-rateapi.com/register)
-- [Dashboard](https://exchange-rateapi.com/profile)
+- [Dashboard](https://exchange-rateapi.com/dashboard/)
 - [Status](https://exchange-rateapi.com/status)
 - [GitHub](https://github.com/Exchange-RateAPI/exchange-rateapi-python)
 
